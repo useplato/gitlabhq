@@ -393,7 +393,7 @@ GEM
       erubi (>= 1.0.0)
       rack (>= 0.9.0)
       rouge (>= 1.0.0)
-    bigdecimal (3.1.7)
+    bigdecimal (3.3.1)
     bindata (2.4.11)
     binding_of_caller (1.0.0)
       debug_inspector (>= 0.0.1)
@@ -447,7 +447,7 @@ GEM
       descendants_tracker (~> 0.0.1)
     colored2 (3.1.2)
     commonmarker (0.23.11)
-    concurrent-ruby (1.2.3)
+    concurrent-ruby (1.3.7)
     connection_pool (2.5.3)
     console (1.29.2)
       fiber-annotation
@@ -494,7 +494,7 @@ GEM
       activerecord (>= 5.a)
       database_cleaner-core (~> 2.0.0)
     database_cleaner-core (2.0.1)
-    date (3.4.1)
+    date (3.5.1)
     deb_version (1.0.2)
     debug_inspector (1.1.0)
     deckar01-task_list (2.3.4)
@@ -612,7 +612,7 @@ GEM
     factory_bot_rails (6.4.4)
       factory_bot (~> 6.5)
       railties (>= 5.0.0)
-    faraday (2.13.1)
+    faraday (2.14.3)
       faraday-net_http (>= 2.0, < 3.5)
       json
       logger
@@ -622,8 +622,8 @@ GEM
       faraday (>= 0.8)
     faraday-multipart (1.1.1)
       multipart-post (~> 2.0)
-    faraday-net_http (3.1.0)
-      net-http
+    faraday-net_http (3.4.4)
+      net-http (~> 0.5)
     faraday-net_http_persistent (2.1.0)
       faraday (~> 2.5)
       net-http-persistent (~> 4.0)
@@ -1178,7 +1178,7 @@ GEM
     mini_histogram (0.3.1)
     mini_magick (4.12.0)
     mini_mime (1.1.2)
-    mini_portile2 (2.8.8)
+    mini_portile2 (2.8.9)
     minitest (5.11.3)
     mixlib-cli (2.1.8)
     mixlib-config (3.0.27)
@@ -1204,7 +1204,7 @@ GEM
       uri
     net-http-persistent (4.0.5)
       connection_pool (~> 2.2)
-    net-imap (0.5.6)
+    net-imap (0.5.15)
       date
       net-protocol
     net-ldap (0.17.1)
@@ -1222,7 +1222,7 @@ GEM
     nio4r (2.7.0)
     nkf (0.2.0)
     no_proxy_fix (0.1.2)
-    nokogiri (1.18.8)
+    nokogiri (1.19.4)
       mini_portile2 (~> 2.8.2)
       racc (~> 1.4)
     notiffany (0.1.3)
@@ -1255,7 +1255,7 @@ GEM
       plist (~> 3.1)
       train-core
       wmi-lite (~> 1.0)
-    oj (3.16.11)
+    oj (3.17.3)
       bigdecimal (>= 3.0)
       ostruct (>= 0.2)
     oj-introspect (0.8.0)
@@ -1423,7 +1423,7 @@ GEM
       rubypants (~> 0.2)
     orm_adapter (0.5.0)
     os (1.1.4)
-    ostruct (0.6.1)
+    ostruct (0.6.3)
     pact (1.64.0)
       pact-mock_service (~> 3.0, >= 3.3.1)
       pact-support (~> 1.16, >= 1.16.9)
@@ -1908,7 +1908,7 @@ GEM
     thread_safe (0.3.6)
     thrift (0.16.0)
     tilt (2.0.11)
-    timeout (0.4.3)
+    timeout (0.6.1)
     timfel-krb5-auth (0.8.3)
     tins (1.31.1)
       sync
@@ -2093,7 +2093,7 @@ DEPENDENCIES
   circuitbox (= 2.0.0)
   click_house-client!
   commonmarker (~> 0.23.10)
-  concurrent-ruby (~> 1.1)
+  concurrent-ruby (~> 1.3)
   connection_pool (~> 2.5.3)
   countries (~> 4.0.0)
   coverband (= 6.1.5)
@@ -2259,11 +2259,11 @@ DEPENDENCIES
   net-ntp
   net-protocol (~> 0.1.3)
   nkf (~> 0.2.0)
-  nokogiri (~> 1.18)
+  nokogiri (~> 1.19)
   oauth2 (~> 2.0)
   octokit (~> 9.0)
   ohai (~> 18.1)
-  oj (~> 3.16.0, >= 3.16.10)
+  oj (~> 3.17.3)
   oj-introspect (~> 0.8)
   omniauth (~> 2.1.0)
   omniauth-alicloud (~> 3.0.0)
